@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhésion · ONG KINA</title>
+<meta name="description" content="Devenez membre actif, bienfaiteur, d'honneur ou partenaire de l'ONG KINA.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="envoi.js" defer></script>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <div class="nav">
+      <a class="brand" href="index.html"><img src="kina-logo.png" alt="Logo de l'ONG KINA" width="336" height="400"><span><b>KINA</b></span></a>
+      <ul><li><a href="index.html">Accueil</a></li><li><a href="campagne.html">Campagne</a></li><li><a href="adhesion.html" class="cta-nav" aria-current="page">Adhésion</a></li><li><a href="galerie.html">Galerie</a></li><li><a href="prix.html">Prix KINA</a></li><li><a href="contact.html">Contacts</a></li></ul>
+    </div>
+  </div>
+</div>
+
+<main>
+<section class="phead"><div class="wrap">
+  <div class="over">Adhésion</div>
+  <h1>Rejoindre <span class="red">KINA</span></h1>
+  <p>Protéger l'enfance, c'est l'affaire de tous. Choisissez la façon dont vous souhaitez vous engager à nos côtés.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="types"><div class="type"><h3>Membre actif</h3><p>Participe aux actions et aux campagnes de KINA sur le terrain.</p><span class="tag">Cotisation annuelle</span></div><div class="type"><h3>Membre bienfaiteur</h3><p>Soutient financièrement l'ONG sans s'engager sur le terrain.</p><span class="tag">Don libre</span></div><div class="type"><h3>Membre d'honneur</h3><p>Personnalité qui parraine la cause et lui donne de la visibilité.</p><span class="tag">Sur invitation</span></div><div class="type"><h3>Partenaire</h3><p>Entreprise, école ou association qui s'associe à la campagne ou au Prix KINA.</p><span class="tag">Convention de partenariat</span></div><div class="type"><h3>Bénévole</h3><p>Donne de son temps et de ses compétences pour une mission précise.</p><span class="tag">Engagement libre</span></div></div>
+  <div class="formwrap" id="formulaire">
+    <div class="aside">
+      <div class="over">Formulaire d'adhésion</div>
+      <h2>Je veux m'engager</h2>
+      <p>Remplissez ce formulaire puis envoyez-le par WhatsApp ou par e-mail : notre équipe vous recontacte rapidement pour finaliser votre adhésion.</p>
+      <p>Vous préférez en parler directement ? WhatsApp : <a href="https://wa.me/2250748059926">(+225) 07 48 05 99 26</a></p>
+    </div>
+    <form class="kf" data-kina="Demande d'adhésion" novalidate>
+      <div class="full"><label for="a-type">Type d'adhésion <i>*</i></label><select id="a-type" name="type" required><option value="">Choisir…</option><option>Membre actif</option><option>Membre bienfaiteur</option><option>Membre d'honneur</option><option>Partenaire</option><option>Bénévole</option></select></div>
+      <div><label for="a-nom">Nom <i>*</i></label><input id="a-nom" name="nom" required autocomplete="family-name"></div>
+      <div><label for="a-prenom">Prénom(s) <i>*</i></label><input id="a-prenom" name="prenom" required autocomplete="given-name"></div>
+      <div><label for="a-tel">Téléphone / WhatsApp <i>*</i></label><input id="a-tel" name="telephone" type="tel" required autocomplete="tel" placeholder="+225 …"></div>
+      <div><label for="a-mail">E-mail</label><input id="a-mail" name="email" type="email" autocomplete="email"></div>
+      <div><label for="a-ville">Ville / commune <i>*</i></label><input id="a-ville" name="ville" required></div>
+      <div><label for="a-org">Structure (pour un partenaire)</label><input id="a-org" name="structure" placeholder="Entreprise, école, association…"></div>
+      <fieldset class="full missions" id="a-missions"><legend>Missions souhaitées <span>(plusieurs choix possibles)</span></legend><div class="mgrid"><label class="mi"><input type="checkbox" name="missions[]" value="Ambassadeur·rice de la campagne contre la maltraitance"> Ambassadeur·rice de la campagne contre la maltraitance</label><label class="mi"><input type="checkbox" name="missions[]" value="Animateur·rice de sensibilisation (écoles, quartiers)"> Animateur·rice de sensibilisation (écoles, quartiers)</label><label class="mi"><input type="checkbox" name="missions[]" value="Écoutant·e / accompagnateur·rice des victimes"> Écoutant·e / accompagnateur·rice des victimes</label><label class="mi"><input type="checkbox" name="missions[]" value="Juriste ou conseiller·ère bénévole"> Juriste ou conseiller·ère bénévole</label><label class="mi"><input type="checkbox" name="missions[]" value="Psychologue / travailleur·se social·e"> Psychologue / travailleur·se social·e</label><label class="mi"><input type="checkbox" name="missions[]" value="Chargé·e de communication et réseaux sociaux"> Chargé·e de communication et réseaux sociaux</label><label class="mi"><input type="checkbox" name="missions[]" value="Photographe / vidéaste"> Photographe / vidéaste</label><label class="mi"><input type="checkbox" name="missions[]" value="Collecte de fonds et partenariats"> Collecte de fonds et partenariats</label><label class="mi"><input type="checkbox" name="missions[]" value="Organisation d'événements et du Prix KINA"> Organisation d'événements et du Prix KINA</label><label class="mi"><input type="checkbox" name="missions[]" value="Logistique et coordination régionale"> Logistique et coordination régionale</label></div></fieldset>
+      <div class="full"><label for="a-msg">Vos motivations ou compétences</label><textarea id="a-msg" name="message"></textarea></div>
+      <div class="full check"><input id="a-ok" type="checkbox" name="consentement" value="oui" required><label for="a-ok" style="text-transform:none;letter-spacing:0;font-weight:600;font-size:14.5px;margin:0">J'accepte que l'ONG KINA utilise ces informations pour traiter mon adhésion (voir la <a href="confidentialite.html">politique de confidentialité</a>). <i>*</i></label></div>
+      <div class="full sendrow"><button class="btn wa" type="submit" value="whatsapp">Envoyer par WhatsApp</button><button class="btn red" type="submit" value="email">Envoyer par e-mail</button></div>
+      <p class="full sendnote">Le bouton ouvre WhatsApp ou votre messagerie avec votre demande déjà rédigée : il vous suffit d'appuyer sur « Envoyer ».</p>
+    </form>
+  </div>
+</div></section>
+</main>
+<script>
+(function(){var t=document.getElementById('a-type'),m=document.getElementById('a-missions');
+function u(){m.hidden=(t.value!=='Bénévole');} t.addEventListener('change',u);
+if(location.hash==='#benevole'){t.value='Bénévole';} u();})();
+</script>
+
+<footer>
+  <div class="wrap">
+    <span class="foot-id"><a class="fb" href="https://www.facebook.com/ongkina" target="_blank" rel="noopener" aria-label="Page Facebook de l'ONG KINA"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.8-4.69 4.54-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a>© 2026 ONG KINA · Côte d'Ivoire</span>
+    <nav class="foot-links" aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Politique de confidentialité</a></nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# Site statique : aucune construction nécessaire, Netlify publie le dossier tel quel.
+[build]
+  publish = "."
+  command = ""
