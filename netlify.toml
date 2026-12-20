@@ -1,4 +1,5 @@
-# Site statique : aucune construction nécessaire, Netlify publie le dossier tel quel.
+# Site statique publié tel quel. Le petit script flux.py crée seulement flux.xml
+# (flux RSS de la galerie, relié à la page Facebook pour publier automatiquement).
 [build]
   publish = "."
-  command = ""
+  command = "python3 flux.py"
