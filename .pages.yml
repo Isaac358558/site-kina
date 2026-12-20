@@ -35,3 +35,22 @@ content:
             label: Lien YouTube ou Facebook
             type: string
             required: true
+
+  - name: coordonnees
+    label: Coordonnées (e-mail, WhatsApp, Facebook)
+    type: file
+    path: data/contacts.json
+    format: json
+    fields:
+      - name: email
+        label: Adresse e-mail
+        type: string
+        required: true
+      - name: whatsapp
+        label: Numéro WhatsApp (ex. (+225) 07 48 05 99 26)
+        type: string
+        required: true
+      - name: facebook
+        label: Lien de la page Facebook
+        type: string
+        required: true

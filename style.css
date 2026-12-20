@@ -324,3 +324,11 @@ form.kf{background:var(--soft);border:1px solid var(--line);padding:28px;display
 .banner h1 .k{color:#141414}
 .banner h1 .rr{color:var(--red)}
 .banner h1 .cr{color:#96683D;-webkit-text-stroke:2px #141414}
+/* Coordonnées : icônes Facebook, WhatsApp, e-mail */
+footer .foot-ic{display:inline-flex;gap:8px;margin-right:4px}
+.contact .ci dt{display:flex;align-items:center;gap:8px}
+.contact .ci .ico{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;color:#fff;background:var(--black)}
+.contact .ci .ico svg{width:16px;height:16px}
+.contact .ci.wa .ico{background:#25D366}
+.contact .ci.fbk .ico{background:#1877F2}
+.contact .ci.ml .ico{background:var(--red)}
